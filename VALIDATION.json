@@ -1,0 +1,62 @@
+{
+  "schema": "modporter.neo2612-candidate-strict-checkpoint.v1",
+  "schemaVersion": 2,
+  "passed": true,
+  "target": "neoforge@26.1.2",
+  "modId": "constructionwand",
+  "run": "cw-fe21c723",
+  "artifact": {
+    "filename": "constructionwand-26.1.2-2.12.jar",
+    "bytes": 357372,
+    "sha256": "f37c5a8af20d13563ccd61f43785200956d5abff3858564580036f39b008c650"
+  },
+  "producer": {
+    "filename": "modporter-0.5.0-all.jar",
+    "version": "0.5.0",
+    "sourceCommit": "e21c7233c1e607dc48a1f534fae3248b3d86113e",
+    "sha256": "0e032289249f1246c31a2c723b74ed24b136bf23559c771280d79bbade16ea94"
+  },
+  "receiptSha256": "e93752143b79a3bbc4e217092e811fb8a7225925826110189f380e7e2c42b98b",
+  "routeLedgerSha256": "9d9d6a0f6b50115cdbf7c4685035e16134436e4f838bace5fc84ce6ed3f19026",
+  "metrics": {
+    "upstreamJavaFilesUnchanged": 61,
+    "compiledClassEntries": 134,
+    "packagedResourceEntries": 54,
+    "generatedJsonCount": 33,
+    "excludedGeneratedJsonCount": 0,
+    "datagenLogAllowedConditions": 0
+  },
+  "lanes": {
+    "server": {
+      "passed": true,
+      "receiptSha256": "c7668849d38f684c98458dc9ca9de6f9f1922c4bebc08003c303422d4fefd095",
+      "processStartCount": 1,
+      "worldLoadCount": 1,
+      "scenarioCount": 2,
+      "unknownLogFindingCount": 0
+    },
+    "gametest": {
+      "passed": true,
+      "receiptSha256": "7d6d6b51ba8511c6b607f4aa682b19461a46ddf5617fbe229d7e73616c6dd415",
+      "processStartCount": 1,
+      "worldLoadCount": 1,
+      "scenarioCount": 2,
+      "unknownLogFindingCount": 0
+    },
+    "client": {
+      "passed": true,
+      "receiptSha256": "635ce8ffdff6132a886e3a403dedeabd1704218e35961f77e8a9f5eebd4a0e01",
+      "processStartCount": 1,
+      "worldLoadCount": 1,
+      "scenarioCount": 4,
+      "unknownLogFindingCount": 0
+    }
+  },
+  "twoHopChain": {
+    "route": "forge@1.20.1->neoforge@1.21.1->neoforge@26.1.2",
+    "run": "chain-cw-e21c723",
+    "passed": true,
+    "chainSourceSha256": "d2207de5be29f65872d3254357b8b0be96a97cfbcc6fc6fc61cdb2acbbebaed2"
+  },
+  "scope": "Per-candidate exact-JAR strict checkpoint across compile/datagen, server, gametest, and client quick-load; detailed item and block behavior remains for developer review."
+}

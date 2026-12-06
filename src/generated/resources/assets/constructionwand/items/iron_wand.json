@@ -1,0 +1,48 @@
+{
+  "model": {
+    "type": "constructionwand:modporter_legacy_registered_item",
+    "item": "constructionwand:iron_wand",
+    "model": {
+      "type": "constructionwand:modporter_legacy_overrides",
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "constructionwand:item/iron_wand",
+        "tints": [
+          {
+            "type": "constructionwand:modporter_legacy_tint",
+            "layer": 0
+          },
+          {
+            "type": "constructionwand:modporter_legacy_tint",
+            "layer": 1
+          }
+        ]
+      },
+      "overrides": [
+        {
+          "model": {
+            "type": "minecraft:model",
+            "model": "constructionwand:item/iron_wand_core",
+            "tints": [
+              {
+                "type": "constructionwand:modporter_legacy_tint",
+                "layer": 0
+              },
+              {
+                "type": "constructionwand:modporter_legacy_tint",
+                "layer": 1
+              }
+            ]
+          },
+          "predicates": [
+            {
+              "id": "constructionwand:using_core",
+              "property": "constructionwand:modporter_legacy_property",
+              "threshold": 1.0
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

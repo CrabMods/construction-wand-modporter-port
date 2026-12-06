@@ -1,0 +1,137 @@
+{
+    "schemaVersion": 2,
+    "generator": {
+        "name": "ModPorter",
+        "version": "0.5.0",
+        "repository": "https://github.com/CrabMods/modporter",
+        "license": "Apache-2.0",
+        "jarFile": "modporter-0.5.0-all.jar",
+        "jarSha256": "0e032289249f1246c31a2c723b74ed24b136bf23559c771280d79bbade16ea94",
+        "distribution": "development"
+    },
+    "candidate": {
+        "modId": "constructionwand",
+        "kind": "generated port of a NeoForge 1.21.1 source project without a ModPorter input record"
+    },
+    "inputPort": null,
+    "migration": {
+        "from": "neoforge@1.21.1",
+        "to": "neoforge@26.1.2",
+        "targetLoaderVersion": "26.1.2.126",
+        "rulePack": "neoforge1211-neoforge2612",
+        "validation": "separate exact-artifact strict receipts",
+        "sourceSdkInventorySha256": "60704b611db7b39cecbe7aed972138a783b43535f3c3d0e9608265a24f1dcaac"
+    },
+    "generatedSupportSources": [
+        {
+            "path": "src/main/java/com/modporter/generated/constructionwand/v2612/client/LegacyItemVisuals.java",
+            "sha256": "092f25e7dd9e117d8e3680800d0572c4ae487f9d492f5c220f89dc1a4638ad6c",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/constructionwand/v2612/client/LegacyWorldGeometry.java",
+            "sha256": "1e3ca4a8145f838213d0cf5df087643a4c6403a4ca187c96347f5444420bbf88",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/constructionwand/v2612/datagen/CustomLoaderBuilder.java",
+            "sha256": "995c53838c4b65d433fa74f696cf52644606f32427c9a1dc9142b9d998b92f0b",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/constructionwand/v2612/datagen/ElementBuilder.java",
+            "sha256": "60d4ee6b23e4b1dc7072ee51dff6d756176fc75af0f37de1831e482ae732b3bf",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/constructionwand/v2612/datagen/ItemLayerModelBuilder.java",
+            "sha256": "69183e3856ae52fae2d84abfd6e9da59188935c998568433bd3736fea6294b6e",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/constructionwand/v2612/datagen/LegacyGeneratedResources.java",
+            "sha256": "4c646529658ad1156b10d7668455556ba85c7afbaf19037873281abae88d15e3",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/constructionwand/v2612/datagen/LegacyItemModelProvider.java",
+            "sha256": "17f98b14efbb7531f5dbac0e4f8c94ba757f64907dde98a5a84de6d0107f8da4",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/constructionwand/v2612/datagen/ModelBuilder.java",
+            "sha256": "b7aed90a2f42b3da0acf0f30a11b12909d43df4d43719b432d797b35dc98fba8",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/constructionwand/v2612/datagen/ModelFile.java",
+            "sha256": "ac8cc29809ae7851f445cb756f1cfd199eabced70d6aeaa213f74fd6b9c24c69",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/constructionwand/v2612/datagen/SeparateTransformsModelBuilder.java",
+            "sha256": "7544126a12267ea3ac1e0d193fe69fef8193e3169e87030812efd944b4e3c327",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/constructionwand/v2612/inventory/LegacyInventoryLists.java",
+            "sha256": "b7ef05e2ce37ce438bcf503c9feb2df29858b839f55e2e686b71d8f426352a94",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/constructionwand/v2612/mixin/LegacyItemUseClientMixin.java",
+            "sha256": "28025f3a7ce7a63b40227fae7ce4c15b205f28e4a7ecf59339f97fdb5c4fa6e7",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/constructionwand/v2612/mixin/LegacyItemUseServerMixin.java",
+            "sha256": "dfbe88cc762a9ecae3f1e9194890aaafce66019714a2f9dd44d4ee6827f75e69",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/constructionwand/v2612/models/LegacyPredicateItemModel.java",
+            "sha256": "8f3852ca73d0025e5cb5133f4fda687a6bdf1a29fe6da708eb5038c784054314",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/constructionwand/v2612/models/LegacyRegisteredItemModel.java",
+            "sha256": "0eca92f2db1b2066a21887e6afcefb8cbb35a3d37a7c28ca3eb6057633010fe7",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/constructionwand/v2612/nbt/LegacyNbt.java",
+            "sha256": "d82f445bf16c8a782f0dda054a281c72316990e1ffa9ef180fb09cfac984a248",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/constructionwand/v2612/recipes/LegacyRecipeRegistries.java",
+            "sha256": "84aaf27be765379b01c37f450f62f06bda0699f88bc9c0d229543f602eb2ff58",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/constructionwand/v2612/recipes/LegacyRecipeSerializers.java",
+            "sha256": "9dbcb6eacdcaba595a6f1646bb5df090ff99ef9a6383d4b26dbda48951650876",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/constructionwand/v2612/render/LegacyBlockOutline.java",
+            "sha256": "d164ae2b2fe9f3cfc2d5fba518d5cd3b81d96239276c8a2672b42425cc6a3611",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/constructionwand/v2612/transfer/LegacyItemHandler.java",
+            "sha256": "c9a8df49dc59ded4abeb2df486bf92a48d23a3c9af655187ee18fa4179e8eaa5",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/constructionwand/v2612/world/LegacyItemUseResults.java",
+            "sha256": "430f1c7124a8462571fc18af93c856b4d7c9bb7f5d6c488a6943ea9f3d6f115e",
+            "license": "Apache-2.0"
+        }
+    ],
+    "supportLicense": "Apache-2.0",
+    "policy": {
+        "metadataAndPackagingEditsOnly": false,
+        "modLogicHandPatches": false
+    }
+}

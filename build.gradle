@@ -1,0 +1,133 @@
+
+
+plugins {
+    id 'eclipse'
+    id 'idea'
+    id 'maven-publish'
+    id("net.neoforged.moddev") version "2.0.148"
+}
+
+version = "${minecraft_version}-${version_major}.${version_minor}"
+group = "${author}.${modid}"
+base.archivesName = "${modid}"
+
+// Mojang ships Java 17 to end users in 1.18+, so your mod should target Java 17.
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+
+println "Java: ${System.getProperty 'java.version'}, JVM: ${System.getProperty 'java.vm.version'} (${System.getProperty 'java.vendor'}), Arch: ${System.getProperty 'os.arch'}"
+neoForge {
+    version = project.neo_forge_version
+
+    
+
+    runs {
+        client {
+            client()
+            systemProperty 'forge.logging.markers', 'REGISTRIES'
+            logLevel = org.slf4j.event.Level.DEBUG
+        }
+        server {
+            server()
+            programArgument '--nogui'
+            systemProperty 'forge.logging.markers', 'REGISTRIES'
+            logLevel = org.slf4j.event.Level.DEBUG
+        }
+        gameTestServer {
+            type = "gameTestServer"
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        }
+        data {
+            clientData()
+            programArguments.addAll '--mod', project.mod_id, '--all', '--output', file('src/generated/resources/').getAbsolutePath(), '--existing', file('src/main/resources/').getAbsolutePath()
+        }
+    }
+
+    mods {
+        "${project.mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+sourceSets.main.resources {
+    srcDir 'src/generated/resources'
+}
+
+tasks.matching { it.name == 'prepareGameTestServerRun' }.configureEach {
+    doLast {
+        def gameTestStructures = file('src/main/resources/gameteststructures')
+        if (gameTestStructures.exists()) {
+            copy {
+                from gameTestStructures
+                into file('run/gameteststructures')
+            }
+        }
+    }
+}
+
+repositories {
+    maven {
+        url = "https://maven.blamejared.com"
+    }
+    maven {
+        url = "https://maven.theillusivec4.top/"
+    }
+}
+
+dependencies {
+    // NeoForge dependency is now configured via neoForge { } block
+
+    compileOnly "mezz.jei:jei-26.1.2-common-api:29.53.0.115"
+    compileOnly "mezz.jei:jei-26.1.2-neoforge:29.53.0.115"
+    runtimeOnly("mezz.jei:jei-26.1.2-neoforge:29.53.0.115") { exclude(group: "net.mezzdev.config", module: "mezz_config-26.1.2-neoforge") }
+
+}
+
+jar {
+    manifest {
+        attributes([
+                "Specification-Title": base.archivesName.get(),
+                "Specification-Vendor": "${author}",
+                "Specification-Version": "1", // We are version 1 of ourselves
+                "Implementation-Title": base.archivesName.get(),
+                "Implementation-Version": "${version}",
+                "Implementation-Vendor" :"${author}",
+                "Implementation-Timestamp": new Date().format("yyyy-MM-dd'T'HH:mm:ssZ")
+        ])
+    }
+}
+
+// Example configuration to allow publishing using the maven-publish task
+// This is the preferred method to reobfuscate your jar file
+// However if you are in a multi-project build, dev time needs unobfed jar files, so you can delay the obfuscation until publishing by doing
+//publish.dependsOn('reobfJar')
+
+publishing {
+    publications {
+        mavenJava(MavenPublication) {
+            artifact jar
+        }
+    }
+    repositories {
+        maven {
+            url "file:///${project.projectDir}/mcmodsrepo"
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8' // Use the UTF-8 charset for Java compilation
+}
+
+// modporter-neo2612-packaging-v1
+plugins.withId("java") {
+    sourceSets.main.resources { exclude('.cache', '.cache/**') }
+    tasks.withType(org.gradle.api.tasks.bundling.AbstractArchiveTask).configureEach {
+        preserveFileTimestamps = false
+        reproducibleFileOrder = true
+    }
+    tasks.withType(org.gradle.api.tasks.bundling.Jar).configureEach {
+        exclude('.cache', '.cache/**')
+        from('MODPORTER-LICENSES') { into 'META-INF/modporter' }
+    }
+}
