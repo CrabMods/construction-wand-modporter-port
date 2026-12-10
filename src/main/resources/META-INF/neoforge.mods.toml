@@ -1,5 +1,6 @@
 license = "MIT License"
 [[mods]]
+credits="Ported with ModPorter: https://github.com/CrabMods/modporter"
 modId="constructionwand"
 version="${file.jarVersion}"
 displayName="Construction Wand"

@@ -1,16 +1,15 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "equipment",
-  "key": {
-    "#": "#c:rods/wooden",
-    "X": "#c:ingots/iron"
-  },
-  "pattern": [
-    "  X",
-    " # ",
-    "#  "
-  ],
-  "result": {
-    "id": "constructionwand:iron_wand"
-  }
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "  X",
+        " # ",
+        "#  "
+    ],
+    "key": {
+        "X": "#c:ingots/iron",
+        "#": "#c:rods/wooden"
+    },
+    "result": {
+        "id": "constructionwand:iron_wand"
+    }
 }

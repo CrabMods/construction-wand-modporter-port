@@ -1,16 +1,15 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "equipment",
-  "key": {
-    "#": "#c:rods/wooden",
-    "X": "#c:nether_stars"
-  },
-  "pattern": [
-    "  X",
-    " # ",
-    "#  "
-  ],
-  "result": {
-    "id": "constructionwand:infinity_wand"
-  }
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "  X",
+        " # ",
+        "#  "
+    ],
+    "key": {
+        "X": "#c:nether_stars",
+        "#": "#c:rods/wooden"
+    },
+    "result": {
+        "id": "constructionwand:infinity_wand"
+    }
 }
