@@ -12,7 +12,6 @@ import thetadev.constructionwand.basics.WandUtil;
 import java.util.List;
 import java.util.concurrent.atomic.AtomicInteger;
 import java.util.stream.Stream;
-import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.HolderLookup;
 
 

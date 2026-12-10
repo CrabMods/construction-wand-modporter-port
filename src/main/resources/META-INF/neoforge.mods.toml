@@ -1,19 +1,15 @@
 modLoader = "javafml"
 loaderVersion="[1,)"
 license = "MIT License"
-issueTrackerURL="https://github.com/CrabMods/modporter/issues"
 [[mods]]
-modId="constructionwand"
-version="1.21.1-2.12-modporter.1"
-displayName="Construction Wand (Unofficial Candidate)"
-displayURL="https://github.com/CrabMods/construction-wand-modporter-port"
-logoFile="logo.png"
 credits="Ported with ModPorter: https://github.com/CrabMods/modporter"
-
+modId="constructionwand"
+version="${file.jarVersion}"
+displayName="Construction Wand"
+displayURL="https://github.com/Theta-Dev/ConstructionWand"
+logoFile="logo.png"
 authors="ThetaDev"
 description='''
-Unofficial developer research candidate generated with ModPorter. Validation scope: bootstrap / inventory / logs; not item behavior verified.
-
 Construction Wands make building easier!
 
 With a Construction Wand you can place multiple blocks (up to 1024) at once, extending your build on the side you're
