@@ -81,6 +81,7 @@ dependencies {
     compileOnly "mezz.jei:jei-26.1.2-neoforge:29.53.0.115"
     runtimeOnly("mezz.jei:jei-26.1.2-neoforge:29.53.0.115") { exclude(group: "net.mezzdev.config", module: "mezz_config-26.1.2-neoforge") }
 
+    compileOnly "curse.maven:botania-revived-1725641:10205416"
 }
 
 jar {
@@ -118,6 +119,8 @@ publishing {
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8' // Use the UTF-8 charset for Java compilation
 }
+
+repositories { maven { url = uri("https://www.cursemaven.com") } }
 
 // modporter-neo2612-packaging-v1
 plugins.withId("java") {
