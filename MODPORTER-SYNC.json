@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "modporterRelease": "v0.5.4",
-  "release": "https://github.com/CrabMods/modporter/releases/tag/v0.5.4",
-  "producerSha256": "32492b8fc18f2e61c606b8e9b2b19ffd91e5e39655f51da44a3896f78a97441c",
+  "modporterRelease": "v0.5.5",
+  "release": "https://github.com/CrabMods/modporter/releases/tag/v0.5.5",
+  "producerSha256": "0f8e79d7885a3065c98127b6f81c98c40eec8fe459e948f8a5263b31537f630a",
   "target": "neoforge@1.21.1",
   "upstream": "https://github.com/Theta-Dev/ConstructionWand.git",
   "upstreamCommit": "bc64f11a7d799e921995821878a031bcfde4e22a",
-  "validationReceiptSha256": "82c5d01d62a33c4cc7f8732db20ba417f73b2ef1df57674a3ae287375b6e657e",
-  "sourcePayloadSha256": "372bf87f4245f457f9d22a52ae8820c78a25e8fb6d969d72281131fa384ed267",
-  "previousBranchHead": "a8f58d354524572686506be9594e92d92529c3d8"
+  "validationReceiptSha256": "6f72af46b23f59ba9c2472d34fdbdfd6b115912fd9719f1f64ce71214555bc35",
+  "sourcePayloadSha256": "0b4e3fe7b84e060eacb38fee9d10c75c8300a7301f643461d2abd72226489ed4",
+  "previousBranchHead": "99ee372faa0191410cbe8a8803721d37a91dce10"
 }
