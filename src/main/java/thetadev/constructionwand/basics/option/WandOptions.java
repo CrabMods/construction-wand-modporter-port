@@ -16,6 +16,7 @@ import java.util.function.Consumer;
 
 
 
+
 public class WandOptions
 {
     public final CompoundTag tag;

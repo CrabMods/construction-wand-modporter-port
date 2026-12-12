@@ -1,7 +1,7 @@
 # Construction Wand — Unofficial ModPorter Port (`26.1.2`)
 
 <!-- modporter-sync:start -->
-Current generated source: [ModPorter v0.5.4](https://github.com/CrabMods/modporter/releases/tag/v0.5.4). See [the refresh record](MODPORTER-SYNC.json) for its source pin and validation digest.
+Current generated source: [ModPorter v0.5.5](https://github.com/CrabMods/modporter/releases/tag/v0.5.5). See [the refresh record](MODPORTER-SYNC.json) for its source pin and validation digest.
 <!-- modporter-sync:end -->
 
 This repository hosts unofficial developer research baselines for bringing

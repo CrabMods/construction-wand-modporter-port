@@ -1,11 +1,12 @@
 license = "MIT License"
 [[mods]]
-credits="Ported with ModPorter: https://github.com/CrabMods/modporter"
 modId="constructionwand"
 version="${file.jarVersion}"
 displayName="Construction Wand"
 displayURL="https://github.com/Theta-Dev/ConstructionWand"
 logoFile="logo.png"
+credits="Ported with ModPorter: https://github.com/CrabMods/modporter"
+
 authors="ThetaDev"
 description='''
 Construction Wands make building easier!
